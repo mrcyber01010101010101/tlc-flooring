@@ -1260,3 +1260,7 @@ nav a {
         margin: 0 auto;
     }
 }
+
+/* prose links */
+.prose a { color: #9a6b1f; text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+.prose a:hover { color: #6e4a12; }
